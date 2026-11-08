@@ -1,0 +1,2271 @@
+{
+ "url": "http://localhost:5199/",
+ "at": "2026-10-23T11:27:27.889Z",
+ "allow": [
+  "few-pictures",
+  "empty-screens"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.4,
+    0.3,
+    0.13,
+    0.19,
+    0.13,
+    0.19,
+    0.36,
+    0.24,
+    0.29,
+    0.96,
+    0.59
+   ],
+   "motion": {
+    "elements": 32,
+    "css": 3,
+    "transitions": 27,
+    "scripted": 2,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 9700,
+     "screens": 10.8,
+     "words": 756,
+     "img": 1,
+     "video": 0,
+     "canvas": 1,
+     "svg": 23,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "frame-001.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Abhinav Elaveni",
+     "words": 2,
+     "chars": 15,
+     "lines": 2,
+     "size": 240,
+     "vw": 16.7,
+     "font": "Schibsted Grotesk",
+     "weight": 800,
+     "tracking": -0.05,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 293,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Abhinav Elaveni",
+     "words": 2,
+     "lines": 2,
+     "size": 240,
+     "font": "Schibsted Grotesk"
+    },
+    "headings": [
+     {
+      "text": "Abhinav Elaveni",
+      "words": 2,
+      "chars": 15,
+      "lines": 2,
+      "size": 240,
+      "vw": 16.7,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 293,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "I own things end to end.",
+      "words": 6,
+      "chars": 24,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.58,
+      "top": 1022,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tools I reach for daily.",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 2101,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A closer look at what I've shipped.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.51,
+      "top": 3897,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Taxmate",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.58,
+      "top": 4190,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "WA Bot",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.58,
+      "top": 4563,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Hybrid Communications",
+      "words": 2,
+      "chars": 21,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.58,
+      "top": 4936,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Where I've worked and what I've built.",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 5470,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Services for real product needs.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.51,
+      "top": 7004,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "abhinavelaveni@gmail.com",
+      "words": 1,
+      "chars": 24,
+      "lines": 1,
+      "size": 108,
+      "vw": 7.5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 8526,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Schibsted Grotesk",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      16,
+      19,
+      20,
+      26,
+      72,
+      108,
+      240
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Schibsted Grotesk",
+      "size": 19,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": -0.01,
+      "contrast": 18.9
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 240,
+      "vw": 16.7,
+      "font": "Schibsted Grotesk",
+      "text": "Abhinav"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#020306",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.5,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#020306",
+       "top": 0,
+       "hsl": {
+        "h": 225,
+        "s": 0.5,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#f3f5f8",
+       "top": 8145,
+       "hsl": {
+        "h": 216,
+        "s": 0.26,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f3f5f8",
+       "share": 0.69
+      },
+      {
+       "color": "#b9bec4",
+       "share": 0.27
+      },
+      {
+       "color": "#020306",
+       "share": 0.04
+      },
+      {
+       "color": "#04070f",
+       "share": 0
+      },
+      {
+       "color": "#f4f5f8",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#74c2ee",
+      "hsl": {
+       "h": 202,
+       "s": 0.78,
+       "l": 0.69
+      },
+      "fg": "#04070f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 0,
+     "height": 32,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Resume",
+      "Explore my work"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 64,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "schibsted grotesk"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 9700,
+    "margins": {
+     "left": 48,
+     "right": 48
+    },
+    "sections": [
+     {
+      "sel": "section#home.frame.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 17,
+      "media": 0,
+      "middle": 303,
+      "heading": {
+       "text": "Abhinav",
+       "size": 240,
+       "tag": "h1"
+      },
+      "left": 38,
+      "right": 64,
+      "textLeft": 38,
+      "textRight": 64,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.frame.section-gap",
+      "tag": "section",
+      "top": 900,
+      "height": 1078,
+      "words": 175,
+      "media": 0,
+      "middle": 271,
+      "heading": {
+       "text": "I own things end to end.",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 53,
+      "textLeft": 48,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.frame.section-gap",
+      "tag": "section",
+      "top": 1978,
+      "height": 1796,
+      "words": 120,
+      "media": 0,
+      "middle": 78,
+      "heading": {
+       "text": "Tools I reach for daily.",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.reveal.in-view",
+      "tag": "div",
+      "top": 3897,
+      "height": 141,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-[clamp(48px,7vw,96px)]",
+      "tag": "div",
+      "top": 4134,
+      "height": 1092,
+      "words": 107,
+      "media": 0,
+      "middle": 245,
+      "heading": {
+       "text": "Taxmate",
+       "size": 72,
+       "tag": "h3"
+      },
+      "left": 48,
+      "right": 79,
+      "textLeft": 48,
+      "textRight": 79,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.reveal.in-view",
+      "tag": "div",
+      "top": 5470,
+      "height": 141,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-[clamp(48px,7vw,96px)].space-y-16",
+      "tag": "div",
+      "top": 5707,
+      "height": 766,
+      "words": 138,
+      "media": 0,
+      "middle": 404,
+      "heading": {
+       "text": "Frontend Developer",
+       "size": 26,
+       "tag": "h3"
+      },
+      "left": 48,
+      "right": 203,
+      "textLeft": 48,
+      "textRight": 203,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-[clamp(80px,10vw,140px)].space-y-12",
+      "tag": "div",
+      "top": 6614,
+      "height": 146,
+      "words": 28,
+      "media": 0,
+      "middle": 348,
+      "heading": {
+       "text": "Jyothismathi Institute Of Technology & Science",
+       "size": 26,
+       "tag": "h3"
+      },
+      "left": 48,
+      "right": 287,
+      "textLeft": 48,
+      "textRight": 287,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.frame.section-gap",
+      "tag": "section",
+      "top": 6882,
+      "height": 1263,
+      "words": 135,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Services for real product needs.",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 270,
+      "textLeft": 48,
+      "textRight": 270,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.frame.relative",
+      "tag": "section",
+      "top": 8145,
+      "height": 900,
+      "words": 32,
+      "media": 0,
+      "middle": 96,
+      "heading": {
+       "text": "abhinavelaveni",
+       "size": 108,
+       "tag": "a"
+      },
+      "left": 48,
+      "right": 35,
+      "textLeft": 48,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.frame.bg-background",
+      "tag": "footer",
+      "top": 9045,
+      "height": 655,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 5172,
+      "height": 288
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Abhinav Elaveni",
+      "size": 240,
+      "top": 293,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 553,
+      "n": 26
+     },
+     {
+      "x": 38,
+      "n": 14
+     },
+     {
+      "x": 638,
+      "n": 3
+     },
+     {
+      "x": 701,
+      "n": 1
+     },
+     {
+      "x": 811,
+      "n": 1
+     },
+     {
+      "x": 884,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 46,
+    "bodySize": 19,
+    "stage": true,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.26,
+    0.33,
+    0.35,
+    0.28,
+    0.27,
+    0.33,
+    0.44,
+    0.28,
+    0.86,
+    0.69
+   ],
+   "motion": {
+    "elements": 32,
+    "css": 3,
+    "transitions": 27,
+    "scripted": 2,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10040,
+     "screens": 9.8,
+     "words": 756,
+     "img": 1,
+     "video": 0,
+     "canvas": 1,
+     "svg": 23,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "frame-001.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Abhinav Elaveni",
+     "words": 2,
+     "chars": 15,
+     "lines": 2,
+     "size": 130.6,
+     "vw": 17,
+     "font": "Schibsted Grotesk",
+     "weight": 800,
+     "tracking": -0.05,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 631,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Abhinav Elaveni",
+     "words": 2,
+     "lines": 2,
+     "size": 130.6,
+     "font": "Schibsted Grotesk"
+    },
+    "headings": [
+     {
+      "text": "Abhinav Elaveni",
+      "words": 2,
+      "chars": 15,
+      "lines": 2,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 631,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "I own things end to end.",
+      "words": 6,
+      "chars": 24,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 1104,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tools I reach for daily.",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 2496,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A closer look at what I've shipped.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.65,
+      "top": 4327,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Taxmate",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 4532,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "WA Bot",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 4935,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Hybrid Communications",
+      "words": 2,
+      "chars": 21,
+      "lines": 1,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 5338,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Where I've worked and what I've built.",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 5818,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Services for real product needs.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 48.4,
+      "vw": 6.3,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.65,
+      "top": 7233,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "abhinavelaveni@gmail.com",
+      "words": 1,
+      "chars": 24,
+      "lines": 1,
+      "size": 57.6,
+      "vw": 7.5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 8926,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Schibsted Grotesk",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      16,
+      18,
+      20,
+      23,
+      48,
+      58,
+      131
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Schibsted Grotesk",
+      "size": 17.9,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": -0.01,
+      "contrast": 18.9
+     },
+     "measureChars": 54,
+     "max": {
+      "size": 130.6,
+      "vw": 17,
+      "font": "Schibsted Grotesk",
+      "text": "Abhinav"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#020306",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.5,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#020306",
+       "top": 0,
+       "hsl": {
+        "h": 225,
+        "s": 0.5,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#f3f5f8",
+       "top": 8465,
+       "hsl": {
+        "h": 216,
+        "s": 0.26,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f3f5f8",
+       "share": 0.69
+      },
+      {
+       "color": "#b9bec4",
+       "share": 0.27
+      },
+      {
+       "color": "#020306",
+       "share": 0.04
+      },
+      {
+       "color": "#04070f",
+       "share": 0
+      },
+      {
+       "color": "#f4f5f8",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#74c2ee",
+      "hsl": {
+       "h": 202,
+       "s": 0.78,
+       "l": 0.69
+      },
+      "fg": "#04070f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 0,
+     "height": 32,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Resume",
+      "Explore my work"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 64,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "schibsted grotesk"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10040,
+    "margins": {
+     "left": 26,
+     "right": 26
+    },
+    "sections": [
+     {
+      "sel": "section#home.frame.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 17,
+      "media": 0,
+      "middle": 87,
+      "heading": null,
+      "left": 21,
+      "right": 42,
+      "textLeft": 21,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.frame.section-gap",
+      "tag": "section",
+      "top": 1024,
+      "height": 1392,
+      "words": 175,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "I own things end to end.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 26,
+      "right": 79,
+      "textLeft": 26,
+      "textRight": 79,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.frame.section-gap",
+      "tag": "section",
+      "top": 2416,
+      "height": 1831,
+      "words": 120,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Tools I reach for daily.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 26,
+      "right": 26,
+      "textLeft": 26,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.frame.section-gap",
+      "tag": "section",
+      "top": 4247,
+      "height": 1491,
+      "words": 114,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A closer look at what I've shipped.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 26,
+      "right": 178,
+      "textLeft": 26,
+      "textRight": 178,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.frame.section-gap",
+      "tag": "section",
+      "top": 5738,
+      "height": 1414,
+      "words": 173,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Where I've worked and what I've built.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 26,
+      "right": 137,
+      "textLeft": 26,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.frame.section-gap",
+      "tag": "section",
+      "top": 7153,
+      "height": 1312,
+      "words": 135,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Services for real product needs.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 26,
+      "right": 196,
+      "textLeft": 26,
+      "textRight": 196,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.frame.relative",
+      "tag": "section",
+      "top": 8465,
+      "height": 1024,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "abhinavelaveni",
+       "size": 58,
+       "tag": "a"
+      },
+      "left": 26,
+      "right": 18,
+      "textLeft": 26,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.frame.bg-background",
+      "tag": "footer",
+      "top": 9489,
+      "height": 551,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 26,
+      "right": 26,
+      "textLeft": 26,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 8644,
+      "height": 336
+     },
+     {
+      "top": 9052,
+      "height": 336
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Abhinav Elaveni",
+      "size": 131,
+      "top": 631,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 21,
+      "n": 38
+     },
+     {
+      "x": 106,
+      "n": 3
+     },
+     {
+      "x": 166,
+      "n": 1
+     },
+     {
+      "x": 254,
+      "n": 1
+     },
+     {
+      "x": 318,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 44,
+    "bodySize": 18,
+    "stage": true,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.32,
+    0.42,
+    0.38,
+    0.23,
+    0.4,
+    0.38,
+    0.28,
+    0.42,
+    0.34,
+    0.42,
+    0.61,
+    0.63
+   ],
+   "motion": {
+    "elements": 32,
+    "css": 3,
+    "transitions": 27,
+    "scripted": 2,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 10465,
+     "screens": 12.4,
+     "words": 750,
+     "img": 1,
+     "video": 0,
+     "canvas": 1,
+     "svg": 23,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "frame-001.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Abhinav Elaveni",
+     "words": 2,
+     "chars": 15,
+     "lines": 2,
+     "size": 68,
+     "vw": 17.4,
+     "font": "Schibsted Grotesk",
+     "weight": 800,
+     "tracking": -0.05,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 481,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Abhinav Elaveni",
+     "words": 2,
+     "lines": 2,
+     "size": 68,
+     "font": "Schibsted Grotesk"
+    },
+    "headings": [
+     {
+      "text": "Abhinav Elaveni",
+      "words": 2,
+      "chars": 15,
+      "lines": 2,
+      "size": 68,
+      "vw": 17.4,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 481,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "I own things end to end.",
+      "words": 6,
+      "chars": 24,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 924,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tools I reach for daily.",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.71,
+      "top": 2551,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A closer look at what I've shipped.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4586,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Taxmate",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4745,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "WA Bot",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5123,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Hybrid Communications",
+      "words": 2,
+      "chars": 21,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5500,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Where I've worked and what I've built.",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6008,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Services for real product needs.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7685,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "abhinavelaveni @gmail.com",
+      "words": 2,
+      "chars": 25,
+      "lines": 2,
+      "size": 44.9,
+      "vw": 11.5,
+      "font": "Schibsted Grotesk",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 9320,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Schibsted Grotesk",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      16,
+      17,
+      20,
+      36,
+      45,
+      68
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Schibsted Grotesk",
+      "size": 17,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": -0.01,
+      "contrast": 18.9
+     },
+     "measureChars": 34,
+     "max": {
+      "size": 68,
+      "vw": 17.4,
+      "font": "Schibsted Grotesk",
+      "text": "Abhinav"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#020306",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.5,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#020306",
+       "top": 0,
+       "hsl": {
+        "h": 225,
+        "s": 0.5,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#f3f5f8",
+       "top": 9054,
+       "hsl": {
+        "h": 216,
+        "s": 0.26,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f3f5f8",
+       "share": 0.68
+      },
+      {
+       "color": "#b9bec4",
+       "share": 0.27
+      },
+      {
+       "color": "#020306",
+       "share": 0.04
+      },
+      {
+       "color": "#f4f5f8",
+       "share": 0
+      },
+      {
+       "color": "#04070f",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#74c2ee",
+      "hsl": {
+       "h": 202,
+       "s": 0.78,
+       "l": 0.69
+      },
+      "fg": "#04070f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Explore my work"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 64,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "schibsted grotesk"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 10465,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section#home.frame.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 17,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Abhinav",
+       "size": 68,
+       "tag": "h1"
+      },
+      "left": 17,
+      "right": 32,
+      "textLeft": 17,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.split",
+      "tag": "div",
+      "top": 924,
+      "height": 492,
+      "words": 41,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 21,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.split.mt-[clamp(80px,10vw,140px)]",
+      "tag": "div",
+      "top": 1496,
+      "height": 895,
+      "words": 128,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "How I work",
+       "size": 13,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 22,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.frame.section-gap",
+      "tag": "section",
+      "top": 2471,
+      "height": 2036,
+      "words": 120,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Tools I reach for daily.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.frame.section-gap",
+      "tag": "section",
+      "top": 4506,
+      "height": 1422,
+      "words": 114,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A closer look at what I've shipped.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-[clamp(48px,7vw,96px)].space-y-16",
+      "tag": "div",
+      "top": 6127,
+      "height": 1092,
+      "words": 138,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Frontend Developer",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-[clamp(80px,10vw,140px)].space-y-12",
+      "tag": "div",
+      "top": 7299,
+      "height": 226,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Jyothismathi Institute Of Technology & Science",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 29,
+      "textLeft": 20,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.frame.section-gap",
+      "tag": "section",
+      "top": 7605,
+      "height": 1449,
+      "words": 135,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Services for real product needs.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 22,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.frame.relative",
+      "tag": "section",
+      "top": 9054,
+      "height": 726,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "abhinavelaveni",
+       "size": 45,
+       "tag": "a"
+      },
+      "left": 20,
+      "right": 47,
+      "textLeft": 20,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.frame.bg-background",
+      "tag": "footer",
+      "top": 9780,
+      "height": 685,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 103,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Abhinav Elaveni",
+      "size": 68,
+      "top": 481,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 17,
+      "n": 44
+     }
+    ],
+    "leftBlocks": 44,
+    "bodySize": 17,
+    "stage": true,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\desktop-page-01.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\desktop-page-02.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\tablet-page-01.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\mobile-page-01.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\after\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

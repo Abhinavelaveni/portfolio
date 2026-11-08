@@ -1,0 +1,2926 @@
+{
+ "url": "http://localhost:5199/",
+ "at": "2026-10-23T11:19:31.130Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.16,
+    0.36,
+    0.22,
+    0.31,
+    0.52,
+    0.35,
+    0.3,
+    0.48,
+    0.29
+   ],
+   "motion": {
+    "elements": 34,
+    "css": 2,
+    "transitions": 29,
+    "scripted": 3,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 8056,
+     "screens": 9,
+     "words": 706,
+     "img": 1,
+     "video": 0,
+     "canvas": 1,
+     "svg": 47,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "frame-001.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+     "words": 9,
+     "chars": 70,
+     "lines": 2,
+     "size": 88,
+     "vw": 6.1,
+     "font": "Fraunces",
+     "weight": 600,
+     "tracking": -0.025,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.53,
+     "top": 451,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+     "words": 9,
+     "lines": 2,
+     "size": 88,
+     "font": "Fraunces"
+    },
+    "headings": [
+     {
+      "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+      "words": 9,
+      "chars": 70,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 451,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A developer who owns things end to end.",
+      "words": 8,
+      "chars": 39,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 1097,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1+",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 1339,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 1339,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "100%",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 1427,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 1427,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Tools and technologies I reach for daily.",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 2345,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A closer look at what I've shipped.",
+      "words": 7,
+      "chars": 35,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 3803,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Where I've worked and what I've built.",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.47,
+      "top": 4773,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Services built around real product needs.",
+      "words": 6,
+      "chars": 41,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 6004,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Have an idea? Let's build something useful.",
+      "words": 7,
+      "chars": 43,
+      "lines": 3,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 7176,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 7,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.86,
+       "mono": false
+      },
+      {
+       "family": "Fraunces",
+       "share": 0.14,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      24,
+      36,
+      37,
+      48,
+      60,
+      88
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.5
+     },
+     "measureChars": 111,
+     "max": {
+      "size": 88,
+      "vw": 6.1,
+      "font": "Fraunces",
+      "text": "Abhinav Elaveni"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07"
+     ],
+     "microLabels": 16,
+     "microLabelShare": 0.02,
+     "microSamples": [
+      "Loading",
+      "Available for new projects",
+      "Scroll",
+      "About",
+      "02",
+      "Skills"
+     ],
+     "upperShare": 0.03,
+     "centerShare": 0.04,
+     "smallText": 11
+    },
+    "eyebrows": [
+     {
+      "text": "Available for new projects",
+      "above": "Abhinav Elaveni Full Stack Developer bui",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 415
+     },
+     {
+      "text": "About",
+      "above": "A developer who owns things end to end.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1061
+     },
+     {
+      "text": "Skills",
+      "above": "Tools and technologies I reach for daily",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 2309
+     },
+     {
+      "text": "Projects",
+      "above": "A closer look at what I've shipped.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3767
+     },
+     {
+      "text": "Experience",
+      "above": "Where I've worked and what I've built.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 4737
+     },
+     {
+      "text": "What I Do",
+      "above": "Services built around real product needs",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 5968
+     },
+     {
+      "text": "Contact",
+      "above": "Have an idea? Let's build something usef",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 7140
+     }
+    ],
+    "numbered": [
+     {
+      "text": "02",
+      "size": 12,
+      "top": 1061
+     },
+     {
+      "text": "03",
+      "size": 12,
+      "top": 2309
+     },
+     {
+      "text": "04",
+      "size": 12,
+      "top": 3767
+     },
+     {
+      "text": "05",
+      "size": 12,
+      "top": 4737
+     },
+     {
+      "text": "06",
+      "size": 12,
+      "top": 5968
+     },
+     {
+      "text": "07",
+      "size": 12,
+      "top": 7140
+     }
+    ],
+    "color": {
+     "bodyBg": "#020306",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.5,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#020306",
+       "top": 0,
+       "hsl": {
+        "h": 225,
+        "s": 0.5,
+        "l": 0.02
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f0f3f4",
+       "share": 0.32
+      },
+      {
+       "color": "#f0f2f3",
+       "share": 0.29
+      },
+      {
+       "color": "#f0f2f4",
+       "share": 0.19
+      },
+      {
+       "color": "#eff2f4",
+       "share": 0.09
+      },
+      {
+       "color": "#fcfcfc",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#74c2ee",
+      "hsl": {
+       "h": 202,
+       "s": 0.78,
+       "l": 0.69
+      },
+      "fg": "#04070f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 40,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Resume",
+      "Explore My Work",
+      "Let's Connect"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 4,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, oklch(0.1 0.012 265) 0%, rgba(0, 0, 0, 0) 45%)",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(184, 145, 47, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(124, 92, 255, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(34, 163, 123, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r"
+     ],
+     "gradientText": 0,
+     "hairlines": 11,
+     "hairlineSamples": [
+      "section#about.relative.border-t 1440px",
+      "section#skills.relative.border-t 1440px",
+      "section#projects.relative.border-t 1440px",
+      "div.card__footer.flex 320px",
+      "div.card__footer.flex 320px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 36,
+     "boxRadius": 32,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1273
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": true,
+     "height": 77,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 8056,
+    "margins": {
+     "left": 168,
+     "right": 168
+    },
+    "sections": [
+     {
+      "sel": "section#home.relative.flex",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 50,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Abhinav Elaveni",
+       "size": 88,
+       "tag": "h1"
+      },
+      "left": 168,
+      "right": 600,
+      "textLeft": 168,
+      "textRight": 600,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.relative.border-t",
+      "tag": "section",
+      "top": 900,
+      "height": 1248,
+      "words": 208,
+      "media": 0,
+      "middle": 103,
+      "heading": {
+       "text": "A developer who owns things end to end.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 168,
+      "right": 196,
+      "textLeft": 168,
+      "textRight": 196,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.relative.border-t",
+      "tag": "section",
+      "top": 2148,
+      "height": 1459,
+      "words": 61,
+      "media": 0,
+      "middle": 12,
+      "heading": {
+       "text": "Tools and technologies I reach for daily.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 168,
+      "right": 168,
+      "textLeft": 168,
+      "textRight": 168,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.relative.border-t",
+      "tag": "section",
+      "top": 3606,
+      "height": 970,
+      "words": 112,
+      "media": 0,
+      "middle": 56,
+      "heading": {
+       "text": "A closer look at what I've shipped.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 168,
+      "right": 184,
+      "textLeft": 168,
+      "textRight": 184,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.relative.border-t",
+      "tag": "section",
+      "top": 4576,
+      "height": 1231,
+      "words": 120,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Where I've worked and what I've built.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 296,
+      "right": 316,
+      "textLeft": 296,
+      "textRight": 347,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.relative.border-t",
+      "tag": "section",
+      "top": 5807,
+      "height": 1172,
+      "words": 138,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Services built around real product needs.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 168,
+      "right": 196,
+      "textLeft": 168,
+      "textRight": 196,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.relative.border-t",
+      "tag": "section",
+      "top": 6979,
+      "height": 843,
+      "words": 39,
+      "media": 0,
+      "middle": 102,
+      "heading": {
+       "text": "Have an idea?",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 232,
+      "right": 265,
+      "textLeft": 232,
+      "textRight": 424,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.relative.border-t",
+      "tag": "footer",
+      "top": 7822,
+      "height": 234,
+      "words": 21,
+      "media": 0,
+      "middle": 268,
+      "heading": null,
+      "left": 168,
+      "right": 188,
+      "textLeft": 168,
+      "textRight": 188,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 1948,
+      "height": 360
+     },
+     {
+      "top": 3448,
+      "height": 316
+     },
+     {
+      "top": 4400,
+      "height": 336
+     },
+     {
+      "top": 5612,
+      "height": 356
+     },
+     {
+      "top": 6780,
+      "height": 360
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+      "size": 88,
+      "top": 451,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 168,
+      "n": 13
+     },
+     {
+      "x": 742,
+      "n": 10
+     },
+     {
+      "x": 184,
+      "n": 8
+     },
+     {
+      "x": 232,
+      "n": 3
+     },
+     {
+      "x": 332,
+      "n": 3
+     },
+     {
+      "x": 312,
+      "n": 2
+     },
+     {
+      "x": 560,
+      "n": 2
+     },
+     {
+      "x": 936,
+      "n": 2
+     },
+     {
+      "x": 296,
+      "n": 1
+     },
+     {
+      "x": 506,
+      "n": 1
+     },
+     {
+      "x": 548,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 46,
+    "bodySize": 14,
+    "stage": true,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.16,
+    0.61,
+    0.47,
+    0.64,
+    0.44,
+    0.58,
+    0.61,
+    0.49,
+    0.51,
+    0.56,
+    0.6
+   ],
+   "motion": {
+    "elements": 34,
+    "css": 2,
+    "transitions": 29,
+    "scripted": 3,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10282,
+     "screens": 10,
+     "words": 706,
+     "img": 1,
+     "video": 0,
+     "canvas": 1,
+     "svg": 47,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "frame-001.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+     "words": 9,
+     "chars": 70,
+     "lines": 2,
+     "size": 53.8,
+     "vw": 7,
+     "font": "Fraunces",
+     "weight": 600,
+     "tracking": -0.025,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 662,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+     "words": 9,
+     "lines": 2,
+     "size": 53.8,
+     "font": "Fraunces"
+    },
+    "headings": [
+     {
+      "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+      "words": 9,
+      "chars": 70,
+      "lines": 2,
+      "size": 53.8,
+      "vw": 7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 662,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A developer who owns things end to end.",
+      "words": 8,
+      "chars": 39,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1221,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1+",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 1463,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 1463,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "100%",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.21,
+      "top": 1463,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.21,
+      "top": 1463,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Tools and technologies I reach for daily.",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 3072,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A closer look at what I've shipped.",
+      "words": 7,
+      "chars": 35,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 4932,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Where I've worked and what I've built.",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 6427,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Services built around real product needs.",
+      "words": 6,
+      "chars": 41,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 7680,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Have an idea? Let's build something useful.",
+      "words": 7,
+      "chars": 43,
+      "lines": 2,
+      "size": 60,
+      "vw": 7.8,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 8943,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 7,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.86,
+       "mono": false
+      },
+      {
+       "family": "Fraunces",
+       "share": 0.14,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      23,
+      24,
+      36,
+      48,
+      54,
+      60
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.5
+     },
+     "measureChars": 93,
+     "max": {
+      "size": 60,
+      "vw": 7.8,
+      "font": "Fraunces",
+      "text": "Have an idea?Let's build something usefu"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07"
+     ],
+     "microLabels": 16,
+     "microLabelShare": 0.02,
+     "microSamples": [
+      "Loading",
+      "Available for new projects",
+      "Scroll",
+      "About",
+      "02",
+      "Skills"
+     ],
+     "upperShare": 0.03,
+     "centerShare": 0.04,
+     "smallText": 11
+    },
+    "eyebrows": [
+     {
+      "text": "Available for new projects",
+      "above": "Abhinav Elaveni Full Stack Developer bui",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 626
+     },
+     {
+      "text": "About",
+      "above": "A developer who owns things end to end.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1185
+     },
+     {
+      "text": "Skills",
+      "above": "Tools and technologies I reach for daily",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3036
+     },
+     {
+      "text": "Projects",
+      "above": "A closer look at what I've shipped.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 4896
+     },
+     {
+      "text": "Experience",
+      "above": "Where I've worked and what I've built.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 6391
+     },
+     {
+      "text": "What I Do",
+      "above": "Services built around real product needs",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 7644
+     },
+     {
+      "text": "Contact",
+      "above": "Have an idea? Let's build something usef",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 8907
+     }
+    ],
+    "numbered": [
+     {
+      "text": "02",
+      "size": 12,
+      "top": 1185
+     },
+     {
+      "text": "03",
+      "size": 12,
+      "top": 3036
+     },
+     {
+      "text": "04",
+      "size": 12,
+      "top": 4896
+     },
+     {
+      "text": "05",
+      "size": 12,
+      "top": 6391
+     },
+     {
+      "text": "06",
+      "size": 12,
+      "top": 7644
+     },
+     {
+      "text": "07",
+      "size": 12,
+      "top": 8907
+     }
+    ],
+    "color": {
+     "bodyBg": "#020306",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.5,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#020306",
+       "top": 0,
+       "hsl": {
+        "h": 225,
+        "s": 0.5,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#080b11",
+       "top": 6578,
+       "hsl": {
+        "h": 220,
+        "s": 0.36,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f0f3f4",
+       "share": 0.32
+      },
+      {
+       "color": "#f0f2f3",
+       "share": 0.29
+      },
+      {
+       "color": "#f0f2f4",
+       "share": 0.19
+      },
+      {
+       "color": "#eff2f4",
+       "share": 0.09
+      },
+      {
+       "color": "#fcfcfc",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#74c2ee",
+      "hsl": {
+       "h": 202,
+       "s": 0.78,
+       "l": 0.69
+      },
+      "fg": "#04070f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 40,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Resume",
+      "Explore My Work",
+      "Let's Connect"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 4,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, oklch(0.1 0.012 265) 0%, rgba(0, 0, 0, 0) 45%)",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(184, 145, 47, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(124, 92, 255, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(34, 163, 123, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r"
+     ],
+     "gradientText": 0,
+     "hairlines": 11,
+     "hairlineSamples": [
+      "section#about.relative.border-t 768px",
+      "section#skills.relative.border-t 768px",
+      "section#projects.relative.border-t 768px",
+      "div.card__footer.flex 316px",
+      "div.card__footer.flex 316px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 36,
+     "boxRadius": 32,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": true,
+     "height": 78,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10282,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section#home.relative.flex",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 50,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 24,
+      "right": 244,
+      "textLeft": 24,
+      "textRight": 244,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.relative.border-t",
+      "tag": "section",
+      "top": 1024,
+      "height": 1851,
+      "words": 208,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A developer who owns things end to end.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 60,
+      "textLeft": 24,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.relative.border-t",
+      "tag": "section",
+      "top": 2875,
+      "height": 1861,
+      "words": 61,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Tools and technologies I reach for daily.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.relative.border-t",
+      "tag": "section",
+      "top": 4735,
+      "height": 1494,
+      "words": 112,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A closer look at what I've shipped.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 40,
+      "textLeft": 24,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.relative.border-t",
+      "tag": "section",
+      "top": 6230,
+      "height": 1254,
+      "words": 120,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Where I've worked and what I've built.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 44,
+      "textLeft": 24,
+      "textRight": 66,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.relative.border-t",
+      "tag": "section",
+      "top": 7483,
+      "height": 1263,
+      "words": 138,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Services built around real product needs.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 48,
+      "textLeft": 24,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.relative.border-t",
+      "tag": "section",
+      "top": 8746,
+      "height": 1283,
+      "words": 39,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Have an idea?",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 57,
+      "textLeft": 24,
+      "textRight": 93,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.relative.border-t",
+      "tag": "footer",
+      "top": 10028,
+      "height": 254,
+      "words": 21,
+      "media": 0,
+      "middle": 131,
+      "heading": null,
+      "left": 24,
+      "right": 44,
+      "textLeft": 24,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 2676,
+      "height": 356
+     },
+     {
+      "top": 4576,
+      "height": 320
+     },
+     {
+      "top": 6056,
+      "height": 332
+     },
+     {
+      "top": 7288,
+      "height": 356
+     },
+     {
+      "top": 8548,
+      "height": 356
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+      "size": 54,
+      "top": 662,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 18
+     },
+     {
+      "x": 24,
+      "n": 16
+     },
+     {
+      "x": 410,
+      "n": 6
+     },
+     {
+      "x": 60,
+      "n": 3
+     },
+     {
+      "x": 216,
+      "n": 1
+     },
+     {
+      "x": 234,
+      "n": 1
+     },
+     {
+      "x": 276,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 46,
+    "bodySize": 14,
+    "stage": true,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.3,
+    0.53,
+    0.49,
+    0.53,
+    0.64,
+    0.56,
+    0.52,
+    0.85,
+    0.59,
+    0.86,
+    0.53,
+    0.89
+   ],
+   "motion": {
+    "elements": 28,
+    "css": 1,
+    "transitions": 24,
+    "scripted": 3,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 12146,
+     "screens": 14.4,
+     "words": 675,
+     "img": 1,
+     "video": 0,
+     "canvas": 1,
+     "svg": 47,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "frame-001.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+     "words": 9,
+     "chars": 70,
+     "lines": 2,
+     "size": 41.6,
+     "vw": 10.7,
+     "font": "Fraunces",
+     "weight": 600,
+     "tracking": -0.025,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 475,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+     "words": 9,
+     "lines": 2,
+     "size": 41.6,
+     "font": "Fraunces"
+    },
+    "headings": [
+     {
+      "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+      "words": 9,
+      "chars": 70,
+      "lines": 2,
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 475,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A developer who owns things end to end.",
+      "words": 8,
+      "chars": 39,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 993,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1+",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1235,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "8",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.41,
+      "top": 1235,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "100%",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1319,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.41,
+      "top": 1319,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Tools and technologies I reach for daily.",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 3113,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A closer look at what I've shipped.",
+      "words": 7,
+      "chars": 35,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 5387,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Taxmate",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5537,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "WA Bot",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 6060,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "Hybrid Communications",
+      "words": 2,
+      "chars": 21,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 6583,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "Where I've worked and what I've built.",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 7327,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Services built around real product needs.",
+      "words": 6,
+      "chars": 41,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 8739,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Have an idea? Let's build something useful.",
+      "words": 7,
+      "chars": 43,
+      "lines": 3,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Fraunces",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 10647,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Fraunces",
+       "share": 0.14,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 18.5
+     },
+     "measureChars": 39,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "Fraunces",
+      "text": "Have an idea?Let's build something usefu"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07"
+     ],
+     "microLabels": 15,
+     "microLabelShare": 0.02,
+     "microSamples": [
+      "Loading",
+      "Available for new projects",
+      "About",
+      "02",
+      "Skills",
+      "03"
+     ],
+     "upperShare": 0.04,
+     "centerShare": 0.04,
+     "smallText": 11
+    },
+    "eyebrows": [
+     {
+      "text": "Available for new projects",
+      "above": "Abhinav Elaveni Full Stack Developer bui",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 439
+     },
+     {
+      "text": "About",
+      "above": "A developer who owns things end to end.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 957
+     },
+     {
+      "text": "Skills",
+      "above": "Tools and technologies I reach for daily",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3077
+     },
+     {
+      "text": "Projects",
+      "above": "A closer look at what I've shipped.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 5351
+     },
+     {
+      "text": "Experience",
+      "above": "Where I've worked and what I've built.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 7291
+     },
+     {
+      "text": "What I Do",
+      "above": "Services built around real product needs",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 8703
+     },
+     {
+      "text": "Contact",
+      "above": "Have an idea? Let's build something usef",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 10611
+     }
+    ],
+    "numbered": [
+     {
+      "text": "02",
+      "size": 12,
+      "top": 957
+     },
+     {
+      "text": "03",
+      "size": 12,
+      "top": 3077
+     },
+     {
+      "text": "04",
+      "size": 12,
+      "top": 5351
+     },
+     {
+      "text": "05",
+      "size": 12,
+      "top": 7291
+     },
+     {
+      "text": "06",
+      "size": 12,
+      "top": 8703
+     },
+     {
+      "text": "07",
+      "size": 12,
+      "top": 10611
+     }
+    ],
+    "color": {
+     "bodyBg": "#020306",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.5,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#020306",
+       "top": 0,
+       "hsl": {
+        "h": 225,
+        "s": 0.5,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#080b11",
+       "top": 1439,
+       "hsl": {
+        "h": 220,
+        "s": 0.36,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f0f3f4",
+       "share": 0.34
+      },
+      {
+       "color": "#f0f2f3",
+       "share": 0.3
+      },
+      {
+       "color": "#f0f2f4",
+       "share": 0.2
+      },
+      {
+       "color": "#eff2f4",
+       "share": 0.05
+      },
+      {
+       "color": "#fcfcfc",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#74c2ee",
+      "hsl": {
+       "h": 202,
+       "s": 0.78,
+       "l": 0.69
+      },
+      "fg": "#04070f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Explore My Work",
+      "Let's Connect"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 4,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, oklch(0.1 0.012 265) 0%, rgba(0, 0, 0, 0) 45%)",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(184, 145, 47, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(124, 92, 255, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+      "button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(34, 163, 123, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r"
+     ],
+     "gradientText": 0,
+     "hairlines": 11,
+     "hairlineSamples": [
+      "section#about.relative.border-t 390px",
+      "section#skills.relative.border-t 390px",
+      "section#projects.relative.border-t 390px",
+      "div.card__footer.flex 310px",
+      "div.card__footer.flex 310px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 36,
+     "boxRadius": 32,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2034
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 82,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 12146,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section#home.relative.flex",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 49,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Abhinav Elaveni",
+       "size": 42,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 43,
+      "textLeft": 24,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.relative.border-t",
+      "tag": "section",
+      "top": 844,
+      "height": 2120,
+      "words": 208,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A developer who owns things end to end.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 26,
+      "textLeft": 24,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.relative.border-t",
+      "tag": "section",
+      "top": 2964,
+      "height": 2275,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Tools and technologies I reach for daily.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.relative.border-t",
+      "tag": "section",
+      "top": 5238,
+      "height": 1940,
+      "words": 112,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "A closer look at what I've shipped.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 40,
+      "textLeft": 24,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.relative.border-t",
+      "tag": "section",
+      "top": 7178,
+      "height": 1412,
+      "words": 120,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Where I've worked and what I've built.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 44,
+      "textLeft": 24,
+      "textRight": 50,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.relative.border-t",
+      "tag": "section",
+      "top": 8590,
+      "height": 1884,
+      "words": 113,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Services built around real product needs.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 41,
+      "textLeft": 24,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.relative.border-t",
+      "tag": "section",
+      "top": 10474,
+      "height": 1250,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.relative.border-t",
+      "tag": "footer",
+      "top": 11724,
+      "height": 422,
+      "words": 21,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 24,
+      "right": 65,
+      "textLeft": 24,
+      "textRight": 65,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 2812,
+      "height": 264
+     },
+     {
+      "top": 8440,
+      "height": 260
+     },
+     {
+      "top": 9964,
+      "height": 1812
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Abhinav Elaveni Full Stack Developer building modern digital products.",
+      "size": 42,
+      "top": 475,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 22
+     },
+     {
+      "x": 24,
+      "n": 14
+     },
+     {
+      "x": 60,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 41,
+    "bodySize": 14,
+    "stage": true,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"Have an idea? Let's build something useful.\" → 3 lines (7 words, 60px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "7 eyebrow/kicker label(s) above headings: \"Available for new projects\" above \"Abhinav Elaveni Full Stack Developer bui\"; \"About\" above \"A developer who owns things end to end.\"; \"Skills\" above \"Tools and technologies I reach for daily\"; \"Projects\" above \"A closer look at what I've shipped.\"; \"Experience\" above \"Where I've worked and what I've built.\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"02\", \"03\", \"04\", \"05\", \"06\", \"07\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "16 tiny uppercase letter-spaced labels (e.g. \"Loading\", \"Available for new projects\", \"Scroll\", \"About\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "4 gradient fill(s): div.absolute.inset-0 → linear-gradient(to top, oklch(0.1 0.012 265) 0%, rgba(0, 0, 0, 0) 45%) | button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(184, 145, 47, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r | button.relative.flex → radial-gradient(70% 90% at 30% 20%, rgba(124, 92, 255, 0.22), rgba(0, 0, 0, 0) 70%), linear-gradient(135deg, r",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "11 thin rule(s)/divider line(s): section#about.relative.border-t 1440px | section#skills.relative.border-t 1440px | section#projects.relative.border-t 1440px | div.card__footer.flex 320px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "1 box(es) drawn with a 1px outline.",
+   "fix": "Prefer a filled surface or no box.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "11 different font sizes (10, 12, 14, 16, 18, 24, 36, 37, 48, 60, 88).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 1 picture(s) on the page (1 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 1440,
+   "message": "Longest paragraph runs about 111 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch).",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "11 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "1 headline(s) wrap past two lines at 390px: \"Have an idea? Let's build something useful.\" → 3 lines (7 words, 48px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "blank-gap",
+   "width": 390,
+   "message": "1 stretch(es) of the page hold nothing at all: 1812px at 9964px (the screen is 844px tall).",
+   "fix": "A fixed picture layer covers the screen here, so the DOM cannot tell whether the stretch is empty: check the screenshots. Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\desktop-page-01.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\desktop-page-02.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\tablet-page-01.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\mobile-page-01.jpg",
+    "C:\\Users\\H4CK3R\\Desktop\\newportfolio-main\\.taste-skill\\before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
